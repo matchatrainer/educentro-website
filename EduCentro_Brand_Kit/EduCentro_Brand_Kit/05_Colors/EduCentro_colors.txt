@@ -1,0 +1,11 @@
+EduCentro brand colours
+(CMYK values are straight RGB conversions - confirm with your printer before large print runs)
+
+Centro Navy  #273772  RGB 39,55,114  CMYK 66/52/0/55  HSL (227, 49, 30)  [Primary]
+Centro Blue  #2971B7  RGB 41,113,183  CMYK 78/38/0/28  HSL (210, 63, 44)  [Primary]
+Centro Sky   #4BB3E1  RGB 75,179,225  CMYK 67/20/0/12  HSL (198, 71, 59)  [Primary]
+Black        #000000  RGB 0,0,0  CMYK 0/0/0/100  HSL (0, 0, 0)  [Wordmark / text]
+White        #FFFFFF  RGB 255,255,255  CMYK 0/0/0/0  HSL (0, 0, 100)  [Backgrounds]
+Ink          #0B1220  RGB 11,18,32  CMYK 66/44/0/87  HSL (220, 49, 8)  [Supporting (suggested)]
+Mist         #EEF5FB  RGB 238,245,251  CMYK 5/2/0/2  HSL (208, 62, 96)  [Supporting (suggested)]
+Slate        #5A6478  RGB 90,100,120  CMYK 25/17/0/53  HSL (220, 14, 41)  [Supporting (suggested)]

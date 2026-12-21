@@ -1,0 +1,68 @@
+{
+  "source": "browser-subagent-live-recon",
+  "targetUrl": "https://www.hackerrank.com/",
+  "apiCalls": [],
+  "notes": [
+    "Desktop webview rendered at 1280x800 CSS viewport (1264.8px inner width) due to 1.125x DPI scaling when 1440x900 was requested.",
+    "Headless Playwright received Akamai EdgeSuite Access Denied; no bypass attempted.",
+    "All vertical positions (relY) are relative to the parent section top."
+  ],
+  "viewports": {
+    "desktop": {
+      "requestedWidth": 1440,
+      "effectiveWidth": 1264.8,
+      "scrollHeight": 9434.94,
+      "sections": {
+        "banner": { "width": 1264.8, "height": 42, "badge": { "relY": 12, "width": 36.39, "height": 18 }, "cta": { "relY": 12.84, "width": 146.19, "height": 16.33, "lines": 1 } },
+        "hero": { "width": 1264.8, "height": 980, "nav": { "relY": 0, "height": 72, "innerHeight": 40, "padX": 80 }, "copy": { "relY": 311.52, "width": 724.04, "height": 225 }, "h1": { "width": 724.04, "height": 88, "lines": 1 }, "ctaPrimary": { "width": 157.18, "height": 40 }, "ctaSecondary": { "width": 134.93, "height": 40 }, "ctaGap": 16, "trust": { "relY": 796.05, "height": 183.95, "railWidth": 1104.8, "railHeight": 28.11, "uniqueLogos": 16 } },
+        "shift": { "width": 1264.8, "height": 495.6, "padX": 64.8, "relContentY": 100.8, "h2": { "width": 505.94, "height": 124.8, "lines": 2 }, "body": { "width": 529.26, "height": 294, "pGap": 42 } },
+        "nextGen": { "width": 1264.8, "height": 1148.4, "padX": 64.8, "relHeadY": 100, "h2": { "height": 31.2, "lines": 1 }, "cardWidth": 493, "cardGap": 80, "stage": { "relY": 469.6, "width": 1135.2, "height": 578 } },
+        "build": { "width": 1264.8, "height": 2495.4, "pinHeight": 655.4, "h2": { "width": 844.33, "height": 62.4, "lines": 1 }, "leftColWidth": 430, "stepCollapsedHeight": 29.75, "stepExpandedHeight": 121.75, "steps": 4 },
+        "beforeAfter": { "width": 1264.8, "height": 846.84, "h2": { "width": 730.38, "height": 62.4, "lines": 1 }, "stage": { "relY": 210.4, "width": 1135, "height": 536.44 }, "cardSize": { "width": 183.41, "height": 200.15 }, "avatarCount": 5, "sliderHandle": 33.3 },
+        "voices": { "width": 1264.8, "height": 780.4, "h2": { "width": 590.55, "height": 62.4, "lines": 1 }, "row": { "relY": 210.4, "width": 1135.2, "height": 470, "gap": 12 }, "card": { "width": 274.8, "height": 470 }, "cardCount": 4 },
+        "oneMoreThing": { "width": 1264.8, "height": 631.7, "text": { "relY": 198.25, "width": 510, "height": 234.4 }, "h2": { "width": 458, "height": 62.4, "lines": 1 }, "image": { "relY": 100, "width": 577.2, "height": 430.9 }, "cta": { "width": 183.85, "height": 40 } },
+        "audience": { "width": 1264.8, "height": 706, "row": { "relY": 100, "width": 1135.2, "height": 506, "gap": 20 }, "leftCard": { "width": 781.89, "height": 506 }, "rightCard": { "width": 333.31, "height": 506 } },
+        "bottomCta": { "width": 1264.8, "height": 295.2, "inner": { "relY": 80.8, "width": 1104.8, "height": 134.4 }, "h2": { "width": 491.51, "height": 134.4, "lines": 2 }, "btns": { "width": 308.1, "height": 40, "gap": 16 } },
+        "footer": { "width": 1264.8, "height": 899.4, "top": { "relY": 80, "width": 1104.8, "height": 617 }, "brandWidth": 130, "colsWidth": 821.2, "colWidths": [304.14, 273.74, 243.32], "row2RelY": 434.35, "bottom": { "relY": 797, "height": 22.4 } }
+      }
+    },
+    "tablet": {
+      "requestedWidth": 768,
+      "effectiveWidth": 752.8,
+      "scrollHeight": 8389.08,
+      "sections": {
+        "nav": { "height": 56, "dockedHeight": 48, "hamburgerSize": 24 },
+        "hero": { "height": 980, "h1": { "width": 724, "height": 88, "lines": 1 }, "ctasStacked": false },
+        "trust": { "height": 183.95, "labelLines": 1 },
+        "shift": { "height": 425.6, "h2": { "width": 671.2, "height": 52, "lines": 1 }, "gap": 56 },
+        "nextGen": { "height": 1199.45, "h2": { "height": 31.2, "lines": 1 }, "card": { "width": 643.2, "height": 82 }, "stacked": true },
+        "build": { "height": 1215.54, "h2": { "height": 104, "lines": 2 }, "stacked": true },
+        "beforeAfter": { "height": 561.13, "h2": { "height": 52, "lines": 1 } },
+        "voices": { "height": 664, "h2": { "height": 52, "lines": 1 } },
+        "oneMoreThing": { "height": 894.16, "h2": { "height": 52, "lines": 1 }, "stacked": true },
+        "audience": { "height": 1004, "stacked": true },
+        "bottomCta": { "height": 288.8, "h2": { "width": 575.7, "height": 56, "lines": 1 }, "stacked": true },
+        "footer": { "height": 1000.4, "colWidths": [249.2, 224.3, 199.3], "brandAbove": true }
+      }
+    },
+    "mobile": {
+      "requestedWidth": 390,
+      "effectiveWidth": 375.2,
+      "scrollHeight": 7988.85,
+      "sections": {
+        "nav": { "height": 56, "dockedHeight": 48, "hamburgerSize": 24 },
+        "hero": { "height": 800, "h1": { "width": 338, "height": 96.8, "lines": 2 }, "ctaWidth": 311.2, "ctaGap": 12, "ctasStacked": true },
+        "trust": { "height": 137.05, "labelLines": 2 },
+        "shift": { "height": 424, "h2": { "width": 309.6, "height": 72.8, "lines": 2 }, "centered": true },
+        "nextGen": { "height": 1126.4, "h2": { "height": 26, "lines": 1 }, "card": { "width": 289.6, "height": 64.7 }, "stacked": true },
+        "build": { "height": 945.04, "h2": { "height": 69.43, "lines": 2 }, "stacked": true },
+        "beforeAfter": { "height": 629.43, "h2": { "height": 69.43, "lines": 2 } },
+        "voices": { "height": 702.43, "h2": { "height": 69.43, "lines": 2 }, "horizontalSlider": true },
+        "oneMoreThing": { "height": 708.24, "h2": { "height": 34.71, "lines": 1 }, "stacked": true },
+        "audience": { "height": 794, "stacked": true },
+        "bottomCta": { "height": 347.2, "h2": { "width": 311.2, "height": 78.4, "lines": 2 }, "stacked": true },
+        "footer": { "height": 1398.13, "cols": 2, "rows": 3, "colWidth": 149.6, "colGap": 12 }
+      }
+    }
+  }
+}
